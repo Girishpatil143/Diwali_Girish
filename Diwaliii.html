@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>शुभ दीपावली | Wishes from Girish Patil</title>
+  <style>
+    /* Background gradient animation */
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff6a00, #ee0979);
+      background-size: 400% 400%;
+      animation: gradientMove 8s ease infinite;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    @keyframes gradientMove {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    h1 {
+      font-size: 60px;
+      color: #ffeb3b;
+      text-shadow: 0 0 30px #ffcc00;
+      animation: glowText 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glowText {
+      from { text-shadow: 0 0 20px #ffcc00; }
+      to { text-shadow: 0 0 40px #fff700, 0 0 80px #ff8c00; }
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-top: 20px;
+      color: #fff8e1;
+    }
+
+    .lamp {
+      width: 180px;
+      margin-top: 40px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .footer {
+      margin-top: 50px;
+      font-size: 24px;
+      color: #fff;
+      letter-spacing: 1px;
+      font-style: italic;
+      animation: fadeIn 3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: gold;
+      border-radius: 50%;
+      animation: sparkleAnim 2s infinite;
+    }
+
+    @keyframes sparkleAnim {
+      0%, 100% {opacity: 0;}
+      50% {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+
+  <h1>✨ शुभ दीपावली ✨</h1>
+  <h2>आपल्या आयुष्यात आनंद, प्रेम, आणि यशाची उजळण सतत राहो!</h2>
+
+  <img src="Diwali.jpg" alt="Diwali Lamp" class="lamp">
+
+  <div class="footer">💛 हार्दिक शुभेच्छा - Girish Patil 💛</div>
+
+  <script>
+    // Sparkle effect generator
+    const sparkleCount = 40;
+    for (let i = 0; i < sparkleCount; i++) {
+      const s = document.createElement('div');
+      s.className = 'sparkle';
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.top = Math.random() * 100 + 'vh';
+      s.style.animationDelay = Math.random() * 2 + 's';
+      document.body.appendChild(s);
+    }
+  </script>
+</body>
+</html>
